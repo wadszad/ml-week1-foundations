@@ -1,71 +1,52 @@
-# Machine Learning Foundations — Week 1
+# Salary Prediction using Linear Regression
 
-This repository contains my first machine learning practice project.
+## Project Overview
+
+This project uses Linear Regression to predict employee salary based on years of experience.
+
+## Dataset
+
+The dataset contains:
+- YearsExperience
+- Salary
 
 ## Topics Covered
 
-- Supervised learning
-- Train/test split
-- Linear regression
-- Model evaluation
-
-## Project Goal
-
-Predicting salary using years of experience with Linear Regression.
+- Linear Regression
+- Supervised Learning
+- Train/Test Split
+- Model Evaluation
+- Regression Visualization
 
 ## Tools Used
 
 - Python
 - Pandas
 - NumPy
+- Matplotlib
 - Scikit-learn
 - Jupyter Notebook
 
-## Files
+## Project Workflow
 
-- notebooks/linear_regression_basics.ipynb
-- README.md
-
-## What I Learned
-
-- How to split data into training/testing sets
-- How to train a regression model
-- How to evaluate predictions
-- Basic GitHub workflow
-
+1. Load and explore dataset
+2. Split training/testing data
+3. Train Linear Regression model
+4. Predict salary values
+5. Evaluate model performance
+6. Visualize regression line
 
 ## Results
 
-The Linear Regression model successfully predicted salaries based on years of experience.
+The model showed a strong positive relationship between years of experience and salary.
 
 Evaluation metrics used:
 - Mean Absolute Error (MAE)
 - R² Score
 
-The model showed a positive relationship between salaries and years of experience.
-
----
-
-## Experiments
-
-Different train/test split ratios were tested to observe how model performance changes.
-
-Experiments included:
-- 80% training / 20% testing
-- 70% training / 30% testing
-- 50% training / 50% testing
-
-Observations:
-- Smaller training datasets can reduce model accuracy.
-- Larger training datasets generally improve predictions.
-
----
-
 ## Future Improvements
 
-Planned next steps:
-- Use larger real-world datasets
-- Add data visualization with Matplotlib
-- Learn classification algorithms
-- Explore overfitting and underfitting
-- Try multiple machine learning models
+- Use larger datasets
+- Add feature engineering
+- Explore polynomial regression
+- Compare multiple regression models
